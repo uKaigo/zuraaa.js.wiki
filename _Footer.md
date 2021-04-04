@@ -1,1 +1,1 @@
-Criado por [uKaigo](https://github.com/uKaigo)
+Criado por [uKaigo](https://github.com/uKaigo).
