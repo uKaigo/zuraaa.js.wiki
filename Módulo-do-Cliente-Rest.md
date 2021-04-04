@@ -11,13 +11,13 @@ Módulo para consumir a [API Rest do zuraaa](https://github.com/zuraaa-projects/
 
 Endpoint de usuários
 
-- Tipo: Users
+- Tipo: [Users](https://github.com/uKaigo/zuraaa.js/wiki/Endpoints#new-users)
 
 ### Client#bots
 
 Endpoint de bots
 
-- Tipo: Bots
+- Tipo: [Bots](https://github.com/uKaigo/zuraaa.js/wiki/Endpoints#new-bots)
 
 [obj-docs]: https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/Object
 [num-docs]: https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/Number
