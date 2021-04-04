@@ -7,7 +7,7 @@ Módulo para consumir a [API Rest do zuraaa](https://github.com/zuraaa-projects/
 | options           | [Object][obj-docs] | Não         | {}     | As opções para o cliente. |
 | options.cacheSize | [Number][num-docs] | Não         | 100    | O tamanho do cache.       |
 
-### - Atributos
+### Atributos
 
 | Nome  | Tipo                                                                  | Descrição             |
 |-------|-----------------------------------------------------------------------|-----------------------|
