@@ -1,6 +1,3 @@
-zuraaa.js
-=========
-
 Uma api assíncrona para consumir a api do [zuraaa.com](https://www.zuraaa.com)
 
 Documentação
