@@ -2,10 +2,12 @@ Módulo que cria um servidor interno pronto para ser usado.
 
 ## new Webhook([options])
 
-- \<[Object][obj-docs]\> options - As opções para o webhook. Todos os parâmetros são opcionais.
-  - \<[EventEmitter][evem-docs]?\> emitter - Um emitter adicional que será disparado o evento `zuraaaVote`.
-  - \<[Number][num-docs]?\> port - A porta que o servidor será aberto. O padrão é 8080.
-  - \<[String][str-docs]?\> auth - A chave de autenticação configurada.
+| Nome            | Tipo                      | Obrigatório | Padrão | Descrição                                                 |
+|-----------------|---------------------------|-------------|--------|-----------------------------------------------------------|
+| options         | [Object][obj-docs]        | Não         | {}     | As opções para o webhoo.                                  |
+| options.emitter | [EventEmitter][evem-docs] | Não         | null   | Um emitter adicional para disparar o evento `zuraaaVote`. |
+| options.port    | [Number][num-docs]        | Não         | 8080   | A porta que o servidor será aberto.                       |
+| options.auth    | [String][str-docs]        | Não         | null   | A string para usar como autenticação.                     |
 
 ### Webhook#start()
 
@@ -19,24 +21,30 @@ Fecha o servidor.
 
 Um voto foi recebido.
 
-- <[String][str-docs]> user_id - ID do usuário que votou.
-- <[String][str-docs]> bot_id - ID do bot que foi votado.
-- <[Number][num-docs]> votes - Contagem de votos do bot.
+| Nome    | Tipo               | Descrição                 |
+|---------|--------------------|---------------------------|
+| user_id | [String][str-docs] | ID do usuário que votou.  |
+| bot_id  | [String][str-docs] | ID do bot que foi votado. |
+| votes   | [Number][num-docs] | Contagem de votos do bot. |
 
 ### Evento 'ready'
 
 O servidor está pronto.
 
-- \<[Number][num-docs]\> port - A porta do servidor.
+| Nome | Tipo               | Descrição                 |
+|------|--------------------|---------------------------|
+| port | [Number][num-docs] | A porta que ficou pronta. |
 
 ### Evento 'error'
 
 Ocorreu um erro ao iniciar o servidor.
 
-- \<[Object][obj-docs]\> error - Informações sobre o erro
-- \<[String][str-docs]\> type - O tipo de erro. `ERRADDRINUSE` e `EACCES` são tratados especialmente pelo wrapper.
-- \<[Number][num-docs]\> port - A porta que o servidor está rodando.
-- \<[String][str-docs]\> message - A mensagem do erro (criada pelo wrapper). Apenas disponível para `ERRADDRINUSE` e `EACCES`.
+| Nome          | Tipo               | Descrição                                                                      |
+|---------------|--------------------|--------------------------------------------------------------------------------|
+| error         | [Object][obj-docs] | Informações sobre o erro.                                                      |
+| error.type    | [String][str-docs] | Tipo do erro.                                                                  |
+| error.port    | [Number][num-docs] | A porta do servidor que deu erro.                                              |
+| error.message | [String][str-docs] | A mensagem do erro. Apenas disponível para os tipos `ERRADDRINUSE` e `EACCES`. |
 
 [evem-docs]: https://nodejs.org/api/events.html#events_class_eventemitter
 [obj-docs]: https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/Object
