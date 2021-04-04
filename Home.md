@@ -1,4 +1,7 @@
-Uma api assíncrona para consumir a api do [zuraaa.com](https://www.zuraaa.com)
+zuraaa.js Docs
+==============
+
+Aqui você encontrará a documentação do zuraaa.js
 
 Documentação
 ------------
