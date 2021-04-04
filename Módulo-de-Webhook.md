@@ -4,7 +4,7 @@ Módulo que cria um servidor interno pronto para ser usado.
 
 | Nome            | Tipo                      | Obrigatório | Padrão | Descrição                                                 |
 |-----------------|---------------------------|-------------|--------|-----------------------------------------------------------|
-| options         | [Object][obj-docs]        | Não         | {}     | As opções para o webhoo.                                  |
+| options         | [Object][obj-docs]        | Não         | {}     | As opções para o webhook.                                 |
 | options.emitter | [EventEmitter][evem-docs] | Não         | null   | Um emitter adicional para disparar o evento `zuraaaVote`. |
 | options.port    | [Number][num-docs]        | Não         | 8080   | A porta que o servidor será aberto.                       |
 | options.auth    | [String][str-docs]        | Não         | null   | A string para usar como autenticação.                     |
