@@ -1,6 +1,8 @@
 Webhook
 =======
 
+Módulo que cria um servidor interno pronto p
+
 ## new Webhook([options])
 
 - \<[Object][obj-docs]\> options - As opções para o webhook. Todos os parâmetros são opcionais.
@@ -16,11 +18,19 @@ Inicia o servidor na porta especificada.
 
 Fecha o servidor.
 
+### Evento 'vote'
+
+Um voto foi recebido.
+
+- <[String][str-docs]> user_id - ID do usuário que votou.
+- <[String][str-docs]> bot_id - ID do bot que foi votado.
+- <[Number][num-docs]> votes - Contagem de votos do bot.
+
 ### Evento 'ready'
 
 O servidor está pronto.
 
-- <Number> port - A porta do servidor.
+- \<[Number][num-docs]\> port - A porta do servidor.
 
 ### Evento 'error'
 
