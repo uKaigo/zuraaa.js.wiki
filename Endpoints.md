@@ -32,7 +32,7 @@ Busca pelos bots do usuário.
 | id         | [Number][num-docs]   | Sim         |        | O ID do bot.                                  |
 | fetchOwner | [Boolean][bool-docs] | Não         | true   | Faz um request adicional para incluir o dono. |
 
-**Tipo de retorno:** [Promise][pros-docs]\<Bot\>
+**Tipo de retorno:** [Promise][pros-docs]\<Bot[]\>
 
 [pros-docs]: https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/Promise
 [bool-docs]: https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/Boolean
