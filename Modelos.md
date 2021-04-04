@@ -18,7 +18,7 @@ Os modelos retornado pelo Client.
 
 Busca pelos bots do usuário. Equivalente à [Users#getBots(id)](Endpoints#usersgetbotsid-fetchowner).
 
-**Tipo de retorno:** [Promise][pros-docs]\<Bot[]\>
+**Tipo de retorno:** [Promise][pros-docs]\<[Bot](#new-bot)[]\>
 
 ## new Bot()
 
