@@ -10,7 +10,7 @@ Busca por um usuário na API
 |------|--------------------|-------------|------------------|
 | id   | [Number][num-docs] | Sim         | ID do usuário.   |
 
-**Tipo de retorno:** [Promise][pros-docs]\<User\>
+**Tipo de retorno:** [Promise][pros-docs]\<[User](Modelos#new-user)\>
 
 ### Users#getBots(id, fetchOwner)
 
@@ -21,7 +21,7 @@ Busca pelos bots do usuário.
 | id         | [Number][num-docs]   | Sim         |        | O ID do usuário.                              |
 | fetchOwner | [Boolean][bool-docs] | Não         | true   | Faz um request adicional para incluir o dono. |
 
-**Tipo de retorno:** [Promise][pros-docs]\<Bot\>
+**Tipo de retorno:** [Promise][pros-docs]\<[Bot](Modelos#new-bot)\>
 
 ## new Bots()
 
@@ -32,7 +32,7 @@ Busca pelos bots do usuário.
 | id         | [Number][num-docs]   | Sim         |        | O ID do bot.                                  |
 | fetchOwner | [Boolean][bool-docs] | Não         | true   | Faz um request adicional para incluir o dono. |
 
-**Tipo de retorno:** [Promise][pros-docs]\<Bot[]\>
+**Tipo de retorno:** [Promise][pros-docs]\<[Bot](Modelos#new-bot)[]\>
 
 [pros-docs]: https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/Promise
 [bool-docs]: https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/Boolean
