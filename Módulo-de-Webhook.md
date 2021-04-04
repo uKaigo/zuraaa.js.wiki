@@ -1,7 +1,4 @@
-Webhook
-=======
-
-Módulo que cria um servidor interno pronto p
+Módulo que cria um servidor interno pronto para ser usado.
 
 ## new Webhook([options])
 
